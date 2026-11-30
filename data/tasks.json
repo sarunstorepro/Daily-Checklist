@@ -1,22 +1,6 @@
 {
   "tasks": [
     {
-      "id": "mv4x7lpevx53mp",
-      "text": "waste cover lotions lyzol detol",
-      "status": "completed",
-      "priority": "high",
-      "createdOn": "2026-10-12",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mv56tun7a9x8ex",
-      "text": "check everyone asana and inform everyne about any issu found",
-      "status": "completed",
-      "priority": "high",
-      "createdOn": "2026-10-12",
-      "completedOn": "2026-10-30"
-    },
-    {
       "id": "mv69a94qt5eblp",
       "text": "Contact cleaning team",
       "status": "completed",
@@ -31,110 +15,6 @@
       "priority": "high",
       "createdOn": "2026-10-13",
       "completedOn": null
-    },
-    {
-      "id": "mvrnt3vxhcis1x",
-      "text": "Stone ADA issue check",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-28",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvt4490wsyl8oo",
-      "text": "Medicare Make live and inform customer",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvt44j8hxn5475",
-      "text": "Send reply to Mangemnet channel",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvt45cdqkrrbv8",
-      "text": "Check PHP upgrade task",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvt45j09qehv84",
-      "text": "Update PHP for internal App",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvt47hpwe1n1d5",
-      "text": "PCE check",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvt47wjr1zs8q7",
-      "text": "Check nigel reply about git centeral storage and reply back to him",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvt4ajeo9qsbfw",
-      "text": "Stone message check and update with customer",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvtbheyi6u7uz3",
-      "text": "AI team meeting",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvtbidt449l01o",
-      "text": "stone new projects , check with nigel",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvtbipircenju2",
-      "text": "inutusion CGS",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvtbplfwz2vwbj",
-      "text": "intuison shipsation",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-29"
-    },
-    {
-      "id": "mvtkneky6pricz",
-      "text": "Check Freshdesk MCP and connect and test",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-29",
-      "completedOn": "2026-10-30"
     },
     {
       "id": "mvtkntfjd2alfp",
@@ -159,54 +39,6 @@
       "priority": "urgent",
       "createdOn": "2026-10-29",
       "completedOn": "2026-11-19"
-    },
-    {
-      "id": "mvukutqi92wmj0",
-      "text": "check root dev and reply to customer",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-30",
-      "completedOn": "2026-10-30"
-    },
-    {
-      "id": "mvul4g1x69m1zq",
-      "text": "reply 72725",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-30",
-      "completedOn": "2026-10-30"
-    },
-    {
-      "id": "mvulv8g2aulx6q",
-      "text": "PCE check",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-30",
-      "completedOn": "2026-10-30"
-    },
-    {
-      "id": "mvumclzy7h1c7i",
-      "text": "Reply to artland",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-30",
-      "completedOn": "2026-10-30"
-    },
-    {
-      "id": "mvumlhh00qlynu",
-      "text": "Peak reply",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-30",
-      "completedOn": "2026-10-30"
-    },
-    {
-      "id": "mvumllfn270ot6",
-      "text": "Commonground check",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-10-30",
-      "completedOn": "2026-10-30"
     },
     {
       "id": "mvytn9gnyli9ad",
