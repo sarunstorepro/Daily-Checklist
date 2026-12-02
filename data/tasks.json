@@ -659,10 +659,10 @@
     {
       "id": "mx5ql3ive7chyh",
       "text": "Check nigel message and update with nigel",
-      "status": "pending",
+      "status": "completed",
       "priority": "urgent",
       "createdOn": "2026-12-02",
-      "completedOn": null
+      "completedOn": "2026-12-02"
     },
     {
       "id": "mx5qmvgc720rw3",
