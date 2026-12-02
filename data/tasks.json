@@ -603,10 +603,10 @@
     {
       "id": "mx5q1u0hwf315n",
       "text": "Stone Outage issue check and update with customer",
-      "status": "pending",
+      "status": "completed",
       "priority": "urgent",
       "createdOn": "2026-12-02",
-      "completedOn": null
+      "completedOn": "2026-12-02"
     },
     {
       "id": "mx5q2d7259k1n0",
