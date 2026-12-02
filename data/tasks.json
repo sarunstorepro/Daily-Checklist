@@ -683,10 +683,10 @@
     {
       "id": "mx5rmvscnfmrbi",
       "text": "All tickets and tasks check and update with team",
-      "status": "pending",
+      "status": "completed",
       "priority": "urgent",
       "createdOn": "2026-12-02",
-      "completedOn": null
+      "completedOn": "2026-12-02"
     },
     {
       "id": "mx5zk5we1sz944",
