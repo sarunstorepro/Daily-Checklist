@@ -1,0 +1,60 @@
+{
+  "tasks": [
+    {
+      "id": "mvtko5h53rqkcm",
+      "text": "clude skill",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-29",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mvytn9gnyli9ad",
+      "text": "Correct Pranav Timer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-30",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mvytnjuy8s43it",
+      "text": "Root Website Check and Update with customer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-30",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mvytnoufrgzmg4",
+      "text": "Intusion check",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-30",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mvytq4kfcc33zp",
+      "text": "Stone customer reported issue check",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-30",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mvz0a56ic2c2io",
+      "text": "Peak check and send reply to customer",
+      "status": "completed",
+      "priority": "medium",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mw1osdf9p3vof9",
+      "text": "Soctt tripwhale issue",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-02"
+    }
+  ]
+}
