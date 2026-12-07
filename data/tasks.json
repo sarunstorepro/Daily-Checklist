@@ -25,12 +25,284 @@
       "completedOn": "2026-11-19"
     },
     {
+      "id": "mvtko5h53rqkcm",
+      "text": "clude skill",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-29",
+      "completedOn": "2026-11-02"
+    },
+    {
       "id": "mvujazt1p96z9u",
       "text": "Github central location update with nigel",
       "status": "completed",
       "priority": "urgent",
       "createdOn": "2026-10-29",
       "completedOn": "2026-11-19"
+    },
+    {
+      "id": "mvytn9gnyli9ad",
+      "text": "Correct Pranav Timer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-30",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mvytnjuy8s43it",
+      "text": "Root Website Check and Update with customer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-30",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mvytnoufrgzmg4",
+      "text": "Intusion check",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-30",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mvytopjornlb69",
+      "text": "Samad leave apply",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-30",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mvytq4kfcc33zp",
+      "text": "Stone customer reported issue check",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-10-30",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mvz0a56ic2c2io",
+      "text": "Peak check and send reply to customer",
+      "status": "completed",
+      "priority": "medium",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mw1oniegw5qinb",
+      "text": "Pranav leave apply",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1onrfiw2vbfo",
+      "text": "Intusion Order Sync check",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1onxfmrvaukk",
+      "text": "Root website check and update with customer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1oo6cus54enu",
+      "text": "PCE check and assign task and update with customer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1oobflhik08c",
+      "text": "Customer tickets Check",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1op2jggws3w1",
+      "text": "Intusion COGS check and update with Nigel",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1opa5mn55q0e",
+      "text": "BWG email issue check",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1opslbf2l0vp",
+      "text": "Art landish Server issue check and update with customer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw1osdf9p3vof9",
+      "text": "Soctt tripwhale issue",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-02"
+    },
+    {
+      "id": "mw1oxwfpnt6uc4",
+      "text": "Soctt Pixel cron issue check and update with customer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-02",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw1pfpwjf9unef",
+      "text": "scott Triple Whale security",
+      "status": "completed",
+      "priority": "medium",
+      "createdOn": "2026-11-04",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1phmuabuginq",
+      "text": "Scott Pixel pro issue check and update with customer",
+      "status": "completed",
+      "priority": "medium",
+      "createdOn": "2026-11-04",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1t1w88r6m1io",
+      "text": "Peak 71907 accpet pauymentwgate informteam",
+      "status": "completed",
+      "priority": "medium",
+      "createdOn": "2026-11-04",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1tjy5ky76a76",
+      "text": "check root site completely and inform customer ask cinfirmation. to live luach",
+      "status": "completed",
+      "priority": "medium",
+      "createdOn": "2026-11-04",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw1vcrg9jlpq7n",
+      "text": "Arkida import check with pranav",
+      "status": "completed",
+      "priority": "high",
+      "createdOn": "2026-11-04",
+      "completedOn": "2026-11-04"
+    },
+    {
+      "id": "mw33e24m39tils",
+      "text": "Root Migration Inform customer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw33ebjyy2zk4j",
+      "text": "Root Migration completed inform customer",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw33em2711apo6",
+      "text": "PCE all task check and confirm",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw33etjs27sbsp",
+      "text": "Intusion Shipstation",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw33f18c9i46e6",
+      "text": "Intusion order sync",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw33fmum2efhec",
+      "text": "Check tickets and assign",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw36roztdbheez",
+      "text": "ADA compliance",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw3ev4wdlnixva",
+      "text": "soctt GTM plugin update task",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-05"
+    },
+    {
+      "id": "mw3l8cfvq4ip0w",
+      "text": "artland server issue",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-06"
+    },
+    {
+      "id": "mw3l8iz16zdn2g",
+      "text": "intsuosio CGOS task",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-05",
+      "completedOn": "2026-11-06"
+    },
+    {
+      "id": "mw4iw3qe9jwcuw",
+      "text": "reply to freshdesk ticket",
+      "status": "completed",
+      "priority": "medium",
+      "createdOn": "2026-11-06",
+      "completedOn": "2026-11-06"
+    },
+    {
+      "id": "mw4lwq8dowufi1",
+      "text": "Check Peak urgent issue related to Square",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-06",
+      "completedOn": "2026-11-06"
     },
     {
       "id": "mw4lwwdlkf16os",
@@ -47,6 +319,22 @@
       "priority": "urgent",
       "createdOn": "2026-11-06",
       "completedOn": "2026-11-11"
+    },
+    {
+      "id": "mw4q45nqqiamqk",
+      "text": "foot drums check reply",
+      "status": "completed",
+      "priority": "urgent",
+      "createdOn": "2026-11-06",
+      "completedOn": "2026-11-06"
+    },
+    {
+      "id": "mw4q4b0lixg7f2",
+      "text": "PHP update 8.3",
+      "status": "completed",
+      "priority": "high",
+      "createdOn": "2026-11-06",
+      "completedOn": "2026-11-06"
     },
     {
       "id": "mwbqzsj7kv6p1l",
@@ -435,18 +723,18 @@
     {
       "id": "mx78i7pvs6r9uy",
       "text": "artlndish doofinder issue check",
-      "status": "pending",
+      "status": "completed",
       "priority": "urgent",
       "createdOn": "2026-12-03",
-      "completedOn": null
+      "completedOn": "2026-12-03"
     },
     {
       "id": "mx78idlky7d9ql",
       "text": "artlandish new server creation",
-      "status": "pending",
+      "status": "completed",
       "priority": "urgent",
       "createdOn": "2026-12-03",
-      "completedOn": null
+      "completedOn": "2026-12-03"
     }
   ]
 }
