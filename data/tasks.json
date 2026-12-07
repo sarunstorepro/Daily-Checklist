@@ -33,38 +33,6 @@
       "completedOn": "2026-11-19"
     },
     {
-      "id": "mw3l8cfvq4ip0w",
-      "text": "artland server issue",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-11-05",
-      "completedOn": "2026-11-06"
-    },
-    {
-      "id": "mw3l8iz16zdn2g",
-      "text": "intsuosio CGOS task",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-11-05",
-      "completedOn": "2026-11-06"
-    },
-    {
-      "id": "mw4iw3qe9jwcuw",
-      "text": "reply to freshdesk ticket",
-      "status": "completed",
-      "priority": "medium",
-      "createdOn": "2026-11-06",
-      "completedOn": "2026-11-06"
-    },
-    {
-      "id": "mw4lwq8dowufi1",
-      "text": "Check Peak urgent issue related to Square",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-11-06",
-      "completedOn": "2026-11-06"
-    },
-    {
       "id": "mw4lwwdlkf16os",
       "text": "Freshedesk API update",
       "status": "completed",
@@ -79,22 +47,6 @@
       "priority": "urgent",
       "createdOn": "2026-11-06",
       "completedOn": "2026-11-11"
-    },
-    {
-      "id": "mw4q45nqqiamqk",
-      "text": "foot drums check reply",
-      "status": "completed",
-      "priority": "urgent",
-      "createdOn": "2026-11-06",
-      "completedOn": "2026-11-06"
-    },
-    {
-      "id": "mw4q4b0lixg7f2",
-      "text": "PHP update 8.3",
-      "status": "completed",
-      "priority": "high",
-      "createdOn": "2026-11-06",
-      "completedOn": "2026-11-06"
     },
     {
       "id": "mwbqzsj7kv6p1l",
