@@ -507,10 +507,10 @@
     {
       "id": "mxft49q1m2te7p",
       "text": "check stone auto scale server",
-      "status": "pending",
+      "status": "completed",
       "priority": "urgent",
       "createdOn": "2026-12-08",
-      "completedOn": null
+      "completedOn": "2026-12-08"
     },
     {
       "id": "mxfw8qiam1srmv",
