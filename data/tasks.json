@@ -515,10 +515,10 @@
     {
       "id": "mxfw8qiam1srmv",
       "text": "landing requeiment",
-      "status": "pending",
+      "status": "completed",
       "priority": "urgent",
       "createdOn": "2026-12-08",
-      "completedOn": null
+      "completedOn": "2026-12-08"
     }
   ]
 }
